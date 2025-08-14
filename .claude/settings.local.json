@@ -7,7 +7,9 @@
       "mcp__exa__deep_researcher_start",
       "mcp__exa__deep_researcher_check",
       "WebSearch",
-      "mcp__zen__chat"
+      "mcp__zen__chat",
+      "Bash(mkdir:*)",
+      "Bash(git add:*)"
     ],
     "deny": [],
     "ask": [],

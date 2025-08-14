@@ -19,8 +19,8 @@
 ```
 ~/charm-claude/
 ├── README.md                           # This file
-├── CHARM_CLAUDE_IMPLEMENTATION_PLAN.md # Complete implementation plan  
-├── RESEARCH_SESSION_SUMMARY.md         # All research findings & decisions
+├── COMPREHENSIVE_IMPLEMENTATION_PLAN.md # Complete expert-enhanced implementation plan
+├── RESEARCH_SESSION_SUMMARY.md         # All research findings & decisions  
 └── TECHNICAL_REFERENCE.md              # Code patterns & implementation details
 ```
 

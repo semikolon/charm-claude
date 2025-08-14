@@ -114,11 +114,11 @@ claude-code \
 ```
 ~/charm-claude/
 ├── README.md                           # Project overview and features
-├── EXPERT_ENHANCED_MASTER_PLAN.md      # GPT-5 & Gemini 2.5 Pro validated implementation plan
+├── COMPREHENSIVE_IMPLEMENTATION_PLAN.md # Expert-enhanced master plan (CURRENT)
 ├── CLAUDE_CODE_UI_RESEARCH.md          # Comprehensive CC behavior analysis  
 ├── TECHNICAL_REFERENCE.md              # Code patterns and Crush CLI research
-├── CHARM_CLAUDE_IMPLEMENTATION_PLAN.md # Original implementation plan
 ├── RESEARCH_SESSION_SUMMARY.md         # Research findings summary
+├── SUPERSEDED_*.md                     # Previous planning documents (superseded)
 └── .claude/settings.local.json         # Claude Code local settings
 ```
 
